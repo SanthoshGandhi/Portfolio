@@ -1,296 +1,102 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Santhosh Gandhi — Software Engineer portfolio. C#, .NET, Golang, backend development and cloud-ready systems." />
-  <title>Santhosh Gandhi | Software Engineer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080609">
+<meta name="description" content="Santhosh Gandhi — .NET full-stack engineer building reliable web applications, APIs and automation. Chennai, India.">
+<title>Santhosh Gandhi — Full-Stack Engineer</title>
+<link rel="preload" href="assets/fonts/BarlowCondensed-Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/hero-front.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="script.js"></script>
 </head>
 <body>
-  <div class="noise"></div>
-  <div class="cursor-glow"></div>
-
-  <nav class="nav">
-    <a class="logo" href="#home">Santhosh Gandhi<span>.</span></a>
-    <div class="nav-links">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </div>
-    <a class="nav-cta" href="assets/Santhosh.pdf" download="Santhosh.pdf">Resume <span>↓</span></a>
-  </nav>
-
-  <main>
-    <section id="home" class="hero">
-      <canvas id="particles"></canvas>
-      <div class="hero-orb orb-a"></div>
-      <div class="hero-orb orb-b"></div>
-
-      <div class="hero-content reveal">
-        <p class="eyebrow"><span class="pulse"></span> SOFTWARE ENGINEER · BACKEND</p>
-        <h1>Building systems<br><em>that work.</em></h1>
-        <p class="hero-copy">
-          I design and develop reliable backend applications using
-          <strong>C#/.NET</strong>, <strong>Golang</strong>, APIs, databases and distributed systems.
-        </p>
-        <div class="hero-actions">
-          <a class="btn primary" href="#projects">Explore my work <span>↓</span></a>
-          <a class="btn ghost" href="assets/Santhosh.pdf" download="Santhosh.pdf">Download Resume <span>↓</span></a>
-        </div>
-      </div>
-
-      <div class="hero-code reveal">
-
-  <div class="system-card">
-
-    <div class="system-top">
-      <div class="system-dots">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-
-      <div class="system-title">
-        SANTHOSH_GANDHI.SYSTEM
-      </div>
-
-      <div class="system-status">
-        <i></i> ONLINE
-      </div>
-    </div>
-
-    <div class="system-body">
-
-      <div class="terminal-line">
-        <span class="terminal-symbol">></span>
-        <span>whoami</span>
-      </div>
-
-      <h3>Software Engineer</h3>
-      <p class="system-role">Backend Developer</p>
-
-      <div class="terminal-line stack-line">
-        <span class="terminal-symbol">></span>
-        <span>stack</span>
-      </div>
-
-      <div class="tech-item">
-        <div class="tech-name">
-          <span>C# / .NET</span>
-          <span>95%</span>
-        </div>
-        <div class="tech-bar">
-          <div class="tech-progress progress-dotnet"></div>
-        </div>
-      </div>
-
-      <div class="tech-item">
-        <div class="tech-name">
-          <span>Golang</span>
-          <span>80%</span>
-        </div>
-        <div class="tech-bar">
-          <div class="tech-progress progress-go"></div>
-        </div>
-      </div>
-
-      <div class="tech-item">
-        <div class="tech-name">
-          <span>SQL / APIs</span>
-          <span>90%</span>
-        </div>
-        <div class="tech-bar">
-          <div class="tech-progress progress-api"></div>
-        </div>
-      </div>
-
-      <div class="tech-item">
-        <div class="tech-name">
-          <span>Messaging / Cloud</span>
-          <span>75%</span>
-        </div>
-        <div class="tech-bar">
-          <div class="tech-progress progress-cloud"></div>
-        </div>
-      </div>
-
-      <div class="system-footer">
-        <span>
-          <i class="live-dot"></i>
-          SYSTEMS ONLINE
-        </span>
-
-        <span class="building">
-          BUILDING...
-        </span>
-      </div>
-
-    </div>
-
+<a href="#main" class="skip">Skip to content</a>
+<header class="header hero-active" data-header>
+ <a class="mark" href="#home" aria-label="Santhosh Gandhi home"><span>ant</span><b>.</b></a>
+ <nav class="nav" id="navigation" aria-label="Main navigation"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+ <a href="assets/Santhosh.pdf" download class="resume-link">Résumé <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11m-4-4 4 4 4-4M3 15v3h14v-3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+ <div class="hero-socials" aria-label="Social and contact links"><a href="mailto:santhoshgandhi2000@gmail.com">Mail</a><a href="https://www.linkedin.com/in/santhosh-gandhi-99b912219/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/SanthoshGandhi" target="_blank" rel="noopener noreferrer">GitHub</a><a href="assets/Santhosh.pdf" download>Résumé</a></div>
+ <button class="menu-toggle" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
+ <div class="reading-progress" aria-hidden="true"></div>
+</header>
+<main id="main">
+<section class="hero" id="home" aria-label="Introduction">
+ <div class="hero-stage">
+  <div class="hero-image" aria-hidden="true"><img data-sequence-poster src="assets/hero-front.webp" alt="" width="1672" height="941" fetchpriority="high"><canvas data-sequence-canvas class="hero-frames"></canvas></div>
+  <div class="hero-grade" aria-hidden="true"></div>
+  <div class="hero-title">
+   <h1><span>SANTHOSH</span><span>GANDHI</span></h1>
+   <p class="hero-intro">I'm a .NET full-stack engineer based in Chennai, India, building reliable web applications, APIs and automated systems.</p>
+   <a href="#work" class="hero-work-link">Explore my work <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </div>
-
-</div>
-      <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
-    </section>
-
-    <section id="about" class="section about">
-      <div class="section-label">01 / ABOUT</div>
-      <div class="about-grid">
-        <div>
-          <p class="kicker">Backend engineer with a builder's mindset.</p>
-          <h2>I turn requirements into <span>working systems.</span></h2>
-        </div>
-        <div class="about-text">
-          <p>
-            I'm a Software Engineer focused on server-side application development.
-            My work spans .NET, C#, Golang, SQL Server, REST APIs and asynchronous processing.
-          </p>
-          <p>
-            I enjoy solving practical engineering problems — from scheduling background
-            jobs and designing APIs to data access, messaging, logging and maintainability.
-          </p>
-          <div class="stats">
-            <div><strong>4+</strong><span>Years<br>experience</span></div>
-            <div><strong>.NET</strong><span>Primary<br>stack</span></div>
-            <div><strong>Backend</strong><span>Core<br>focus</span></div>
-          </div>
-          <div class="current-role">
-            <span class="current-dot"></span>
-            <div>
-              <small>CURRENTLY AT</small>
-              <strong>Accenture · Software Engineer</strong>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills" class="section skills">
-      <div class="section-label">02 / TOOLKIT</div>
-      <h2>Technologies I <span>work with.</span></h2>
-      <div class="skill-grid">
-        <div class="skill-card"><b>C# / .NET</b><small>Web APIs · .NET Core · Async</small></div>
-        <div class="skill-card"><b>Golang</b><small>Backend services · APIs</small></div>
-        <div class="skill-card"><b>SQL Server</b><small>Queries · Stored procedures · Data</small></div>
-        <div class="skill-card"><b>EF / Dapper</b><small>ORM · Data access</small></div>
-        <div class="skill-card"><b>RabbitMQ</b><small>Messaging · Async workflows</small></div>
-        <div class="skill-card"><b>Redis</b><small>Caching · Fast data access</small></div>
-        <div class="skill-card"><b>Azure</b><small>Cloud · DevOps ecosystem</small></div>
-        <div class="skill-card"><b>Git / CI-CD</b><small>Source control · Delivery</small></div>
-        <div class="skill-card"><b>JavaScript/ HTML/ CSS</b><small>Web design</small></div>
-        <div class="skill-card"><b>Angular</b><small>Web Backend</small></div>
-      </div>
-    </section>
-
-    <section id="experience" class="section experience">
-      <div class="section-label">03 / EXPERIENCE</div>
-      <h2>Where I've <span>built things.</span></h2>
-      <div class="timeline">
-        <article class="timeline-item">
-          <div class="time">2026 — PRESENT</div>
-          <div>
-            <h3>Software Engineer</h3>
-            <p class="company">Accenture</p>
-            <p>Currently working on software engineering and backend development for enterprise applications and services.</p>
-          </div>
-        </article>
-
-
-        <article class="timeline-item">
-          <div class="time">2022 — 2026</div>
-          <div>
-            <h3>Software Engineer</h3>
-            <p class="company">Psibertech Solutions Pvt Ltd</p>
-            <p>Developed and maintained server-side applications, APIs and automation workflows using C#/.NET, SQL Server, messaging and modern backend practices.</p>
-          </div>
-        </article>
-
-        <article class="timeline-item">
-          <div class="time">2021 — 2022</div>
-          <div>
-            <h3>Software Developer Trainee</h3>
-            <p class="company">App Angadi</p>
-            <p>Worked on C# and WPF desktop applications, including customer onboarding and verification workflows.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="projects" class="section projects">
-      <div class="section-label">04 / SELECTED WORK</div>
-      <div class="project-heading">
-        <h2>Projects that show<br><span>how I think.</span></h2>
-        <p>Real-world systems, automation and application development.</p>
-      </div>
-
-      <div class="project-list">
-        <article class="project-card featured">
-          <div class="project-number">01</div>
-          <div class="project-info">
-            <span class="tag">AUTOMATION · BACKEND</span>
-            <h3>Task Scheduler<br>Automation System</h3>
-            <p>Configurable Cron-based scheduling engine for database queries, API calls, email notifications and parallel background jobs.</p>
-            <div class="techs"><span>.NET 9</span><span>C#</span><span>RabbitMQ</span><span>SQL Server</span><span>EF</span><span>Dapper</span></div>
-          </div>
-          <div class="project-visual scheduler">
-            <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
-            <div class="core">JOB<br>RUN</div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-number">02</div>
-          <div class="project-info">
-            <span class="tag">WPF · FINTECH</span>
-            <h3>Micro-Finance<br>Onboarding</h3>
-            <p>Desktop onboarding and verification workflow with document capture and camera integration.</p>
-            <div class="techs"><span>C#</span><span>WPF</span><span>MVVM</span><span>SQL</span></div>
-          </div>
-          <div class="project-visual document-visual"><div class="doc"></div><div class="scan"></div></div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-number">03</div>
-          <div class="project-info">
-            <span class="tag">UTILITY · C#</span>
-            <h3>Drive Sync<br>Backup Utility</h3>
-            <p>Incremental local backup utility with ZIP compression and sync-based file processing.</p>
-            <div class="techs"><span>C#</span><span>Automation</span><span>File I/O</span></div>
-          </div>
-          <div class="project-visual backup-visual"><div class="backup-bar"></div><div class="backup-bar"></div><div class="backup-bar"></div></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section philosophy">
-      <div class="quote-mark">“</div>
-      <blockquote>Good software is not just code that works.<br><span>It is code that can keep working.</span></blockquote>
-      <p>Clean architecture · maintainability · observability · practical engineering</p>
-    </section>
-
-    <section id="contact" class="section contact">
-      <div class="section-label">05 / CONTACT</div>
-      <div class="contact-wrap">
-        <div>
-          <p class="kicker">Have a role, project or idea?</p>
-          <h2>Let's build something<br><span>useful.</span></h2>
-        </div>
-        <div class="contact-links">
-          <a href="mailto:santhoshgandhi2000@gmail.com">Email<span>↗</span></a>
-          <a href="https://www.linkedin.com/in/santhosh-gandhi-99b912219/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
-          <a href="https://github.com/SanthoshGandhi" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer><span>© 2026 Santhosh Gandhi.</span><span>Designed & built with code.</span></footer>
-  <script src="script.js"></script>
+  <nav class="hero-side" aria-label="Portfolio sections"><a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <p class="transition-line" aria-hidden="true">Behind the interface,<br>there's a system.</p>
+ </div>
+</section>
+<section class="thesis page-gutter" aria-labelledby="thesis-title">
+ <div class="thesis-head"><span class="small">The way I work</span><span class="chapter-ref">Software / systems / web</span></div>
+ <div class="thesis-grid"><h2 id="thesis-title">I build the parts<br>that have to work.</h2><div><p>I’m a software engineer with professional experience in C# and .NET, and hands-on full-stack project work spanning Angular, APIs and cloud-hosted data.</p><p>My approach is practical: understand the problem, build the right system, and make it dependable for the people using it.</p><a href="#experience" class="ink-link">My experience <span>↗</span></a></div></div>
+ <div class="technical-line"><span>C# + .NET</span><span>Angular + JavaScript</span><span>SQL + Firebase</span><span>Go + RabbitMQ</span></div>
+</section>
+<section class="work page-gutter" id="work" aria-labelledby="work-title">
+ <div class="section-index"><span>Selected work</span><span>From application to architecture</span></div>
+ <h2 class="display" id="work-title">Two systems.<br>Different challenges.</h2>
+ <article class="case case-commerce" aria-labelledby="commerce-title">
+  <div class="case-art commerce-art">
+   <svg class="art-svg" viewBox="0 0 820 550" role="img" aria-labelledby="commerce-art-title">
+    <title id="commerce-art-title">Conceptual architecture for an Angular commerce frontend, ASP.NET Core API and Firebase data</title>
+    <defs><linearGradient id="g1" x2="1" y2="1"><stop stop-color="#35212f"/><stop offset="1" stop-color="#130d14"/></linearGradient><linearGradient id="g2" x2="1" y2="1"><stop stop-color="#eaa4bb"/><stop offset="1" stop-color="#9b315d"/></linearGradient><pattern id="grid1" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".07"/></pattern></defs>
+    <rect width="820" height="550" fill="#1d131e"/><rect width="820" height="550" fill="url(#grid1)"/>
+    <g transform="translate(130 53)"><rect x="9" y="9" width="548" height="316" rx="10" fill="#080609" opacity=".55"/><rect width="548" height="316" rx="10" fill="url(#g1)" stroke="#947284"/>
+     <rect x="1" y="1" width="546" height="39" rx="9" fill="#241a25"/><circle cx="20" cy="20" r="4" fill="#d6799c"/><circle cx="34" cy="20" r="4" fill="#bfa2b1"/><circle cx="48" cy="20" r="4" fill="#8b7282"/><text x="95" y="26" fill="#d9c7d1" font-size="14" font-family="sans-serif">Storefront</text>
+     <text x="27" y="77" fill="#f4e1e8" font-family="sans-serif" font-size="20" font-weight="700">PRODUCT CATALOGUE</text>
+     <g transform="translate(27 98)">
+      <rect width="151" height="175" rx="5" fill="#302330" stroke="#76566c"/><rect x="12" y="12" width="127" height="111" rx="4" fill="#b06384"/><path d="M41 107 70 32 112 107Z" fill="#f0b3c9" opacity=".8"/><rect x="12" y="137" width="104" height="6" rx="3" fill="#d6b3c2"/><rect x="12" y="151" width="52" height="6" rx="3" fill="#997889"/>
+      <g transform="translate(170)"><rect width="151" height="175" rx="5" fill="#302330" stroke="#76566c"/><rect x="12" y="12" width="127" height="111" rx="4" fill="#64537e"/><circle cx="75" cy="67" r="36" fill="#c6b1e6" opacity=".82"/><rect x="12" y="137" width="104" height="6" rx="3" fill="#d6b3c2"/><rect x="12" y="151" width="52" height="6" rx="3" fill="#997889"/></g>
+      <g transform="translate(340)"><rect width="151" height="175" rx="5" fill="#302330" stroke="#76566c"/><rect x="12" y="12" width="127" height="111" rx="4" fill="#89564b"/><rect x="45" y="36" width="64" height="64" rx="9" transform="rotate(16 77 68)" fill="#e0aa8b" opacity=".84"/><rect x="12" y="137" width="104" height="6" rx="3" fill="#d6b3c2"/><rect x="12" y="151" width="52" height="6" rx="3" fill="#997889"/></g>
+     </g>
+    </g>
+    <path d="M410 369v37M410 406H230v22M410 406h180v22" fill="none" stroke="#e5a2b5" stroke-width="2" stroke-dasharray="6 7"/>
+    <g transform="translate(90 428)"><rect width="280" height="69" rx="7" fill="#2d1c2a" stroke="#a76b88"/><text x="18" y="27" fill="#d4a7b9" font-size="13" font-family="sans-serif">API / Render</text><text x="18" y="50" fill="#f8ecf3" font-size="20" font-weight="700" font-family="sans-serif">ASP.NET Core</text></g>
+    <g transform="translate(450 428)"><rect width="280" height="69" rx="7" fill="#2d1c2a" stroke="#a76b88"/><text x="18" y="27" fill="#d4a7b9" font-size="13" font-family="sans-serif">Data layer</text><text x="18" y="50" fill="#f8ecf3" font-size="20" font-weight="700" font-family="sans-serif">Firebase</text></g>
+   </svg><span class="art-caption">Concept rendering / application architecture</span>
+  </div>
+  <div class="case-copy"><div class="case-meta"><span>Client project</span><span>Full-stack</span></div><h3 id="commerce-title">Commerce, end to end.</h3><p>Working with a teammate on a client e-commerce application that connects an Angular storefront with a .NET backend and cloud-hosted data.</p><dl class="case-facts"><div><dt>Interface</dt><dd>Angular on Cloudflare</dd></div><div><dt>API</dt><dd>ASP.NET Core on Render</dd></div><div><dt>Data</dt><dd>Firebase</dd></div></dl><details><summary>What I worked on</summary><p>Application architecture, product and cart flows, API development and the deployment setup. I explored cloud-backed image storage and iterated on the data approach as the project evolved.</p></details></div>
+ </article>
+ <article class="case case-automation" aria-labelledby="automation-title">
+  <div class="case-art automation-art"><svg class="art-svg" viewBox="0 0 820 550" role="img" aria-labelledby="automation-art-title">
+   <title id="automation-art-title">Conceptual automation pipeline connecting scheduled jobs, RabbitMQ, parallel workers and execution logs</title>
+   <defs><pattern id="grid2" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#ffffff" stroke-opacity=".065"/></pattern></defs>
+   <rect width="820" height="550" fill="#192322"/><rect width="820" height="550" fill="url(#grid2)"/>
+   <g transform="translate(296 42)"><rect width="228" height="82" rx="6" fill="#233834" stroke="#749e92"/><text x="18" y="28" font-size="14" fill="#aecabe" font-family="sans-serif">TRIGGER</text><text x="18" y="58" font-size="22" font-weight="700" fill="#e7f4ee" font-family="sans-serif">Cron scheduler</text></g>
+   <path d="M410 124v47" stroke="#88c9ae" stroke-width="2" stroke-dasharray="5 6"/>
+   <g transform="translate(296 171)"><rect width="228" height="82" rx="6" fill="#335147" stroke="#9bd9be"/><text x="18" y="28" font-size="14" fill="#c5e6d6" font-family="sans-serif">MESSAGE QUEUE</text><text x="18" y="58" font-size="22" font-weight="700" fill="#e7f4ee" font-family="sans-serif">RabbitMQ</text></g>
+   <path d="M410 253v32H156v31M410 285v31M410 285h254v31" fill="none" stroke="#88c9ae" stroke-width="2" stroke-dasharray="5 6"/>
+   <g transform="translate(54 316)"><rect width="204" height="82" rx="6" fill="#233834" stroke="#739e92"/><text x="17" y="29" font-size="14" fill="#aecabe" font-family="sans-serif">WORKER 01</text><text x="17" y="57" font-size="19" fill="#e7f4ee" font-weight="700" font-family="sans-serif">Database task</text></g>
+   <g transform="translate(308 316)"><rect width="204" height="82" rx="6" fill="#233834" stroke="#739e92"/><text x="17" y="29" font-size="14" fill="#aecabe" font-family="sans-serif">WORKER 02</text><text x="17" y="57" font-size="19" fill="#e7f4ee" font-weight="700" font-family="sans-serif">API task</text></g>
+   <g transform="translate(562 316)"><rect width="204" height="82" rx="6" fill="#233834" stroke="#739e92"/><text x="17" y="29" font-size="14" fill="#aecabe" font-family="sans-serif">WORKER 03</text><text x="17" y="57" font-size="19" fill="#e7f4ee" font-weight="700" font-family="sans-serif">Notification</text></g>
+   <path d="M156 398v28H664v-28M410 398v56" fill="none" stroke="#88c9ae" stroke-width="2" stroke-dasharray="5 6"/>
+   <g transform="translate(296 454)"><rect width="228" height="62" rx="6" fill="#233834" stroke="#749e92"/><text x="18" y="26" font-size="13" fill="#aecabe" font-family="sans-serif">OBSERVABILITY</text><text x="18" y="48" font-size="18" font-weight="700" fill="#e7f4ee" font-family="sans-serif">Execution logs</text></g>
+  </svg><span class="art-caption">Concept rendering / asynchronous task execution</span></div>
+  <div class="case-copy"><div class="case-meta"><span>Psibertech Solutions</span><span>Production automation</span></div><h3 id="automation-title">Make routine work run itself.</h3><p>Designed and developed a configurable scheduling system for recurring database operations, API calls and email notifications.</p><dl class="case-facts"><div><dt>Scheduling</dt><dd>Cron jobs and RabbitMQ</dd></div><div><dt>Execution</dt><dd>Parallel background jobs</dd></div><div><dt>Visibility</dt><dd>REST APIs and centralized logging</dd></div></dl><details><summary>What I worked on</summary><p>Scheduling logic, message distribution, concurrent task processing, REST API configuration and monitoring, with Entity Framework and Dapper for data access. The system helped reduce recurring manual operational work.</p></details></div>
+ </article>
+ <div class="more-work"><div class="section-index"><span>More projects</span><span>Open a project to learn more</span></div>
+  <details class="project-row"><summary><div><small>Professional / e-commerce</small><strong>Reward points system</strong></div><span class="row-tech">C# · .NET · SQL</span><span class="plus" aria-hidden="true"></span></summary><div class="project-detail"><p>Developed and integrated purchase-based reward-point calculation, redemption and history APIs, synchronizing customer balances with order transactions.</p></div></details>
+  <details class="project-row"><summary><div><small>Professional / desktop</small><strong>Micro-finance onboarding</strong></div><span class="row-tech">C# · WPF · SQL</span><span class="plus" aria-hidden="true"></span></summary><div class="project-detail"><p>Built customer verification features including document details, camera capture, validation, UI and data access in a WPF application.</p></div></details>
+  <details class="project-row"><summary><div><small>Personal / prototype</small><strong>AutomatedTask</strong></div><span class="row-tech">.NET · Go · RabbitMQ</span><span class="plus" aria-hidden="true"></span></summary><div class="project-detail"><p>A personal experiment pairing a .NET task-management service with a Go worker, exploring event-driven service boundaries and asynchronous processing. Separate from the production scheduler case study.</p></div></details>
+  <details class="project-row"><summary><div><small>Personal / utility</small><strong>Drive Sync</strong></div><span class="row-tech">C# · File I/O · SQL</span><span class="plus" aria-hidden="true"></span></summary><div class="project-detail"><p>Incremental backup utility for local Google Drive storage, using recursive file processing, ZIP compression and database logging to track backup history.</p><a class="ink-link" href="https://github.com/SanthoshGandhi/Mini-Projects/tree/master/DriveSync" target="_blank" rel="noopener noreferrer">View code <span>↗</span></a></div></details>
+  <details class="project-row"><summary><div><small>Personal / desktop</small><strong>Library management</strong></div><span class="row-tech">C# · WPF · SQL</span><span class="plus" aria-hidden="true"></span></summary><div class="project-detail"><p>Role-based library management with admin and member workflows, book search, issue transactions and business rule validations.</p><a class="ink-link" href="https://github.com/SanthoshGandhi/LibraryManagementSystem" target="_blank" rel="noopener noreferrer">View code <span>↗</span></a></div></details>
+ </div>
+</section>
+<section class="experience page-gutter" id="experience"><div class="section-index"><span>Career history</span><span>2021 to present</span></div><h2 class="display">Built through experience.</h2><div class="timeline">
+ <article><time datetime="2026-05">May 2026 – Present</time><div><p class="company">Accenture</p><h3>Software Engineer</h3><p>Focused on modern .NET, Web API, SQL Server and REST development, with ongoing learning in Azure and the full web stack.</p></div></article>
+ <article><time datetime="2022-05">May 2022 – May 2026</time><div><p class="company">Psibertech Solutions Pvt Ltd</p><h3>Software Engineer</h3><p>Developed automation and commerce backend features using C#, ASP.NET Core, RabbitMQ, Entity Framework and Dapper; worked across REST APIs, data access and production troubleshooting.</p></div></article>
+ <article><time datetime="2021">2021 – 2022</time><div><p class="company">App Angadi</p><h3>Software Developer Trainee</h3><p>Developed customer onboarding and verification functionality in C# and WPF, including camera integration, validation and SQL queries.</p></div></article>
+ </div><a href="assets/Santhosh.pdf" download class="outline-button">Download full résumé</a></section>
+<section class="about page-gutter" id="about"><div class="section-index"><span>Beyond the title</span><span>Chennai, India</span></div><div class="about-grid"><div><h2 class="display">Engineer.<br>Always learning.</h2><p class="about-copy">I enjoy working across the boundaries between a usable interface, well-designed APIs, and reliable data. I care about keeping software understandable to the person who maintains it next.</p><div class="education"><span>Education</span><strong>Bachelor of Computer Applications</strong><p>Jamal Mohamed College, 2017–2020</p></div></div><div class="toolkit"><h3>My toolkit</h3><dl><div><dt>Backend</dt><dd>C#, .NET Core, ASP.NET MVC, REST APIs, Go</dd></div><div><dt>Frontend</dt><dd>Angular, JavaScript, HTML, CSS, WPF</dd></div><div><dt>Data</dt><dd>SQL Server, Firebase, EF, Dapper, LINQ, ADO.NET</dd></div><div><dt>Systems</dt><dd>RabbitMQ, Cron, parallel processing, API design</dd></div><div><dt>Platforms</dt><dd>Git, Azure fundamentals (learning), Cloudflare, Render</dd></div></dl></div></div></section>
+<section class="contact page-gutter" id="contact"><div class="contact-top"><span>Contact</span><span>Let's talk about software.</span></div><h2 class="display">LET'S BUILD<br>SOMETHING.</h2><p>I'm interested in full-stack opportunities where I can build useful, dependable software and keep expanding my engineering skills.</p><div class="contact-links"><a href="mailto:santhoshgandhi2000@gmail.com" class="email-link">Email me <span>↗</span></a><a href="https://www.linkedin.com/in/santhosh-gandhi-99b912219/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com/SanthoshGandhi" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a></div></section>
+</main>
+<footer class="footer page-gutter"><a class="mark" href="#home">ant<b>.</b></a><span>Santhosh Gandhi</span><a href="#home">Back to top</a></footer>
 </body>
 </html>
