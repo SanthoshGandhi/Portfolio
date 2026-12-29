@@ -7,10 +7,32 @@
 <title>Santhosh Gandhi — Full-Stack Engineer</title>
 <link rel="preload" href="assets/fonts/BarlowCondensed-Bold.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="assets/hero-front.webp" as="image">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=film3">
+<script>
+  try {
+    const replay = new URLSearchParams(location.search).get('intro') === '1';
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches &&
+        (!location.hash || location.hash === '#home') &&
+        (replay || !sessionStorage.getItem('ant-intro-film-v3'))) {
+      document.documentElement.classList.add('intro-active');
+      window.introGuard = setTimeout(() => document.documentElement.classList.remove('intro-active'), 7500);
+    }
+  } catch (_) {}
+</script>
 <script type="module" src="script.js"></script>
 </head>
 <body>
+<div class="site-intro" id="site-intro" role="dialog" aria-modal="true" aria-label="Portfolio introduction" hidden>
+ <div class="site-intro-light" aria-hidden="true"></div>
+ <div class="site-intro-stage" aria-hidden="true">
+  <div class="site-intro-frame">
+   <video class="site-intro-video" width="2172" height="724" muted playsinline preload="none" disablepictureinpicture></video>
+   <p class="site-intro-credit">.NET full-stack engineer</p>
+  </div>
+ </div>
+ <button type="button" class="site-intro-skip">Skip intro <span aria-hidden="true">›</span></button>
+</div>
+<script src="intro.js?v=film3" defer></script>
 <a href="#main" class="skip">Skip to content</a>
 <header class="header hero-active" data-header>
  <a class="mark" href="#home" aria-label="Santhosh Gandhi home"><span>ant</span><b>.</b></a>

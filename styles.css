@@ -65,3 +65,90 @@
 }
 /* Slightly tighten the display type to keep the new portrait's eyes unobstructed. */
 @media(min-width:681px){.hero h1{transform:scaleX(.89);transform-origin:left center}}
+
+/* A brief title-film opening, independent of the existing hero and scroll motion. */
+html.intro-active,html.intro-active body{overflow:hidden;overscroll-behavior:none}
+.site-intro{display:none;position:fixed;inset:0;z-index:200;isolation:isolate;background:radial-gradient(ellipse at 87% 55%,#120710 0%,#0a0309 47%,#070407 100%);opacity:1;transition:opacity .55s cubic-bezier(.2,.65,.3,1);align-items:center;justify-content:center;overflow:hidden}
+html.intro-active .site-intro{display:flex}
+.site-intro.is-leaving{opacity:0;pointer-events:none}
+/* The lettering occupies x=108..2065, y=237..480 in the 2172 x 724 source.
+   Fit the uncropped image, not a 16:9 box. Its built-in side margins are ~5%. */
+.site-intro-stage{
+ position:absolute;inset:0;display:grid;place-items:center;container-type:size;
+ /* Symmetric insets keep the optical centre fixed even on notched phones. */
+ inset-inline:max(2px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));
+ inset-block:max(8px,env(safe-area-inset-top,0px),env(safe-area-inset-bottom,0px));
+ pointer-events:none;
+}
+.site-intro-video{
+ display:block;aspect-ratio:3 / 1;height:auto;max-height:100%;
+ width:min(100%,300vh,var(--intro-source-cap,2172px));
+ object-fit:contain;object-position:center;
+ /* A three-pixel optical correction centers the visible NAME, not its matte. */
+ transform:translate(-.046%,.414%);
+ --top-feather:linear-gradient(to bottom,transparent 0%,#000 19%,#000 81%,transparent 100%);
+ --side-feather:linear-gradient(to right,transparent 0%,#000 4%,#000 96%,transparent 100%);
+ -webkit-mask-image:var(--top-feather),var(--side-feather);
+ -webkit-mask-composite:source-in;
+ mask-image:var(--top-feather),var(--side-feather);
+ mask-composite:intersect;
+}
+@supports (width:1cqw){.site-intro-video{width:min(100cqw,300cqh,var(--intro-source-cap,2172px))}}
+
+.site-intro-skip{position:absolute;bottom:max(24px,env(safe-area-inset-bottom));right:max(28px,env(safe-area-inset-right));padding:10px 15px;min-height:44px;min-width:44px;background:transparent;border:1px solid #e5a2b55c;border-radius:2px;color:var(--chalk);font:400 14px/1.2 var(--text);letter-spacing:.02em}
+.site-intro-skip span{color:var(--rose);padding-left:5px}
+.site-intro-skip:hover{background:#26151f}
+@media(max-width:680px){.site-intro-skip{right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){.site-intro{display:none!important}}
+
+/* Film-title direction: actual lettering remains at its original optical center.
+   The color and portrait share one continuous light/dark transition. */
+.site-intro{background:#070407;transition:opacity .95s cubic-bezier(.45,.02,.18,1)}
+.site-intro-light{position:absolute;inset:-12%;pointer-events:none;opacity:0;background:radial-gradient(ellipse at 87% 49%,#350d22 0%,#220817 18%,transparent 59%);transform:translate3d(4%,0,0);transition:opacity 2.2s ease,transform 4.4s ease-out}
+.site-intro.is-playing .site-intro-light{opacity:.63;transform:translate3d(0,0,0)}
+.site-intro-stage{transition:opacity .53s ease}
+.site-intro-frame{position:relative;aspect-ratio:3 / 1;width:min(100%,300vh,var(--intro-source-cap,2172px));max-height:100%}
+@supports (width:1cqw){.site-intro-frame{width:min(100cqw,300cqh,var(--intro-source-cap,2172px))}}
+.site-intro-frame .site-intro-video{width:100%;height:100%}
+.site-intro-credit{position:absolute;inset:77% 0 auto;text-align:center;white-space:nowrap;color:#e5a2b5;font:400 clamp(13px,1.1vw,18px)/1.25 var(--text);letter-spacing:.12em;opacity:0;transform:translateY(8px);transition:transform .65s cubic-bezier(.22,.61,.36,1),opacity .65s ease}
+.site-intro.is-credit .site-intro-credit{opacity:1;transform:translateY(0)}
+.site-intro.is-leaving .site-intro-stage{opacity:0}
+.site-intro.is-leaving .site-intro-skip{opacity:0;transition:opacity .22s}
+.site-intro.is-skip{transition-duration:.35s}
+.site-intro.is-skip .site-intro-stage{transition-duration:.25s}
+html.intro-active:not(.intro-revealing) .hero-image{scale:1.045}
+html.intro-revealing .hero-image{scale:1;transition:scale 1s cubic-bezier(.22,.61,.36,1)}
+html.intro-active:not(.intro-revealing) .hero-title>*,html.intro-active:not(.intro-revealing) .hero-side,html.intro-active:not(.intro-revealing) .header{opacity:0}
+html.intro-revealing .hero-title>*{opacity:1;transition:opacity .65s .2s ease}
+html.intro-revealing .hero-side,html.intro-revealing .header{opacity:1;transition:opacity .5s .43s ease}
+@media(max-width:680px){.site-intro-credit{font-size:13px;letter-spacing:.07em;top:81%}}
+@media(prefers-reduced-motion:reduce){html.intro-active .hero-image{scale:1}html.intro-active .hero-title>*,html.intro-active .hero-side,html.intro-active .header{opacity:1}}
+
+/* Full-screen wine / crimson lighting. Deep center keeps the pink letters clear;
+   the native video matte lightens into the backdrop rather than sitting in a box. */
+.site-intro{
+ background:
+  radial-gradient(ellipse at center,#170b15 0%,#26151fcc 32%,#26151f00 70%),
+  radial-gradient(ellipse at 91% 13%,#a53155da 0%,#a5315544 29%,transparent 63%),
+  radial-gradient(ellipse at 6% 88%,#a531559c 0%,#5d18368a 27%,transparent 63%),
+  linear-gradient(130deg,#26151f 0%,#100a12 39%,#401627 75%,#67203b 100%);
+}
+.site-intro-light{
+ inset:-16%;
+ background:radial-gradient(ellipse at 82% 28%,#e5a2b565 0%,#a531556a 24%,transparent 58%),
+            radial-gradient(ellipse at 18% 76%,#a5315570 0%,transparent 50%);
+ transform:translate3d(4%,3%,0);
+ opacity:.16;
+}
+.site-intro.is-playing .site-intro-light{opacity:.72;transform:translate3d(0,0,0)}
+.site-intro-stage{mix-blend-mode:lighten}
+.site-intro-skip{background:#26151f88;border-color:#e5a2b590;color:#f2edf0}
+.site-intro-skip:hover{background:#26151f}
+@media(max-width:680px){
+ .site-intro{
+  background:radial-gradient(ellipse at center,#170b15 0%,#26151fec 26%,#26151f00 67%),
+             radial-gradient(ellipse at 95% 6%,#a53155e8 0%,transparent 59%),
+             radial-gradient(ellipse at 0% 91%,#a53155b0 0%,transparent 58%),
+             linear-gradient(162deg,#26151f,#110911 49%,#5b1c36 100%);
+ }
+}
